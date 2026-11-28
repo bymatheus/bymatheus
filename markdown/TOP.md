@@ -2,14 +2,17 @@
 
 Sou arquiteto de software no **Consultamais** e cofundador da **M2L Product Studio**. Comecei desenhando interfaces. Hoje, quando projeto uma API, ainda começo pela tela: que decisão a pessoa precisa tomar e quais dados ela precisa ter em mãos?
 
-## Produto e arquitetura
+**No Consultamais**, construí minhas primeiras telas de consulta de crédito em 2016. Hoje lidero a modernização dessa mesma plataforma. Estamos reunindo as regras de consulta e compra de créditos em uma API Laravel para que web e mobile sigam o mesmo contrato. [Conheça o Consultamais](https://consultamais.com.br/)
 
-**No Consultamais**, construí minhas primeiras telas de consulta de crédito em 2016. Hoje lidero a modernização dessa mesma plataforma. Parte do trabalho é tirar as regras de consulta e compra de créditos do legado e reuni-las em uma API Laravel, para que web e mobile sigam o mesmo contrato. Documentamos esse contrato em OpenAPI e testamos o backend com PostgreSQL. [Conheça o Consultamais](https://consultamais.com.br/)
+**Na M2L**, trabalho com fundadores desde a escolha do primeiro fluxo do produto até a operação em produção. Também desenho como usamos IA na engenharia. Um agente pode implementar a mudança e outro revisar o código. Cabe à equipe decidir o que integrar, com os testes e o histórico do pull request em mãos.
 
-**Na M2L**, trabalho com fundadores desde a escolha do primeiro fluxo do produto até sua operação em produção. Também desenho a forma como a equipe usa IA na engenharia: um agente implementa a mudança, outro revisa o diff, e a decisão de integrar leva em conta os testes e o que o revisor encontrou.
+**Na WellCore**, essa parceria passa pelo produto e pela engenharia. A M2L é sócia da WellCore e responde pela estratégia tecnológica, pela arquitetura e pela engenharia da plataforma. Para quem trabalha em uma clínica, isso significa ter a agenda, o relacionamento com pacientes e a gestão da operação no mesmo lugar. [Conheça a WellCore](https://wellcore.com.br/) · [A parceria no site da M2L](https://m2l.studio/#wellcore)
 
-## Um projeto que você pode usar
+[LinkedIn](https://www.linkedin.com/in/matheuscamargoxavier) · [Portfólio](https://matheuscamargo.co)
 
-Escrevi o **WakaTime README** em PHP para trazer minhas métricas de desenvolvimento para esta página. O GitHub Actions consulta os últimos sete dias e atualiza os blocos abaixo. Você pode usar a mesma automação no seu perfil e personalizar o texto que aparece antes e depois dos números. [Ver o projeto e baixar](https://github.com/bymatheus/wakatime-readme#instalação)
+## Últimas entregas
 
-## 📈 Métricas de codificação
+**WakaTime README · GitHub Action**
+Transformei a automação que atualiza este perfil em uma Action que você pode usar no seu. Basta escolher onde as métricas aparecem no Markdown e copiar o workflow. Ela atualiza o bloco diariamente e só cria um commit quando os dados mudam. [Ver o projeto e instalar](https://github.com/bymatheus/wakatime-readme#instalação)
+
+## Minha semana em engenharia

@@ -22,6 +22,7 @@ jobs:
       - name: Gerar e publicar as métricas
         env:
           WAKATIME_USERNAME: ${{ vars.WAKATIME_USERNAME || github.repository_owner }}
+          WAKATIME_PROJECT_GROUPS: ${{ secrets.WAKATIME_PROJECT_GROUPS }}
         run: |
           php cron.php
           bash scripts/publish.sh

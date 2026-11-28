@@ -7,15 +7,10 @@ namespace MplusC\WakatimeReadme;
 use RuntimeException;
 use UnexpectedValueException;
 
+require_once __DIR__ . '/EngineeringWeek.php';
+
 class SearchEngine
 {
-    private const SECTIONS = [
-        'editors' => '💡 Editores',
-        'languages' => '💬 Linguagens',
-        'operating_systems' => '💻 Sistemas operacionais',
-        'categories' => '📦 Categorias',
-    ];
-
     private const START = '<!-- wakatime:start -->';
     private const END = '<!-- wakatime:end -->';
 
@@ -67,38 +62,10 @@ class SearchEngine
     private function formatMetrics(string $json): string
     {
         $response = json_decode($json, true, flags: JSON_THROW_ON_ERROR);
-        $blocks = [];
-        foreach (self::SECTIONS as $key => $label) {
-            $rows = $response['data'][$key] ?? null;
-            if ($rows === null) {
-                continue;
-            }
-            if (!is_array($rows) || !array_is_list($rows)) {
-                throw new UnexpectedValueException("Formato inesperado no grupo $key.");
-            }
-            $lines = [$label, ''];
-            foreach ($rows as $row) {
-                $percent = $row['percent'] ?? null;
-                if (!is_string($row['name'] ?? null) || !is_string($row['text'] ?? null)
-                    || !is_numeric($percent) || $percent < 0 || $percent > 100) {
-                    throw new UnexpectedValueException("Métrica inválida no grupo $key.");
-                }
-                $blocksFilled = (int) round($percent / 4);
-                $bar = str_repeat('█', $blocksFilled) . str_repeat('░', 25 - $blocksFilled);
-                $name = preg_replace('/[[:cntrl:]`]+/u', ' ', $row['name']);
-                $time = preg_replace('/[[:cntrl:]`]+/u', ' ', $row['text']);
-                $lines[] = sprintf('%-25s %-16s %s %6s%%', $name, $time, $bar, $percent);
-            }
-            if (!$rows) {
-                $lines[] = 'Sem atividade no período.';
-            }
-            $blocks[] = "```text\n" . implode("\n", $lines) . "\n```";
+        if (!is_array($response['data'] ?? null)) {
+            throw new UnexpectedValueException('Resposta inválida do WakaTime.');
         }
-        if (!$blocks) {
-            throw new UnexpectedValueException('O WakaTime não retornou nenhum grupo de métricas disponível.');
-        }
-
-        return implode("\n\n", $blocks);
+        return EngineeringWeek::render($response['data']);
     }
 
     private function composeReadme(string $current, string $metrics): string
