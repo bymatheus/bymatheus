@@ -1,19 +1,27 @@
-name: PHP Composer
+name: Métricas do WakaTime
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "5 21 * * *"
+    - cron: '5 21 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wakatime-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  build:
+  atualizar:
+    if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
+    timeout-minutes: 3
     steps:
-    - uses: actions/checkout@v2
-
-    - name: Update composer
-      run: composer update
-
-    - name: Update stats
-      run: composer semanal-update
-      
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Gerar e publicar as métricas
+        env:
+          WAKATIME_USERNAME: ${{ vars.WAKATIME_USERNAME || github.repository_owner }}
+        run: |
+          php cron.php
+          bash scripts/publish.sh
