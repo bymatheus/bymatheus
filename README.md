@@ -17,31 +17,28 @@ Transformei a automação que atualiza este perfil em uma Action que você pode 
 
 ## Minha semana em engenharia
 
-*Medição semanal publicada em 22/11/2026 (São Paulo).*
-
-**59 h 19 min** de atividade registrada
+**81 h 30 min** de atividade registrada · 7 dias ativos · 11 h 38 min por dia ativo
 
 **Linguagens e formatos**
 
-Markdown `40,25%` · PHP `34,22%` · Diff `3,42%` · Outros `22,12%`
+PHP `40,61%` · Markdown `30,61%` · Python `5,64%` · Outros `23,12%`
 
 **Atividades registradas**
 
-Programação com IA `80,62%` · Navegação `10,23%` · Programação `9,02%` · Documentação `0,1%` · Outros `0,02%`
+Programação com IA `86,13%` · Programação `6,97%` · Navegação `4,54%` · Revisão de código `2,34%` · Outros `0,02%`
 
 <details>
 <summary>Ver editores e sistema operacional</summary>
 
 | Editor | Tempo registrado |
 |---|---:|
-| Claude Code | 44 h 05 min |
-| Safari | 7 h 38 min |
-| Warp | 3 h 53 min |
-| ChatGPT | 3 h 01 min |
-| Spotify | 35 min |
-| Notion | 3 min |
-| Discord | 0 min |
-| Zed | 0 min |
+| Claude Code | 64 h 24 min |
+| Safari | 8 h 35 min |
+| ChatGPT | 4 h 15 min |
+| Warp | 3 h 30 min |
+| Spotify | 42 min |
+| Discord | 1 min |
+| Notion | <1 min |
 
 **Sistema operacional** · macOS `100%`
 
