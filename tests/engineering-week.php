@@ -29,7 +29,7 @@ $data = [
 ];
 $out = EngineeringWeek::render($data);
 foreach (['10 h 00 min', '2 dias ativos', '5 h 00 min por dia ativo', '| Backend e APIs | 6 h 00 min | 60% |',
-          '| Web e produto | 3 h 00 min | 30% |', 'Outros `20%`', 'Sem atividade', 'A&#124;B', 'macOS', '<details>'] as $expected) {
+          '| Web e produto | 3 h 00 min | 30% |', '| Outros |', 'Sem atividade', 'A&#124;B', 'macOS', '<details>'] as $expected) {
     verify(str_contains($out, $expected), $expected);
 }
 foreach (['projeto-a', 'projeto-b', 'externo'] as $privateName) {

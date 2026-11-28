@@ -21,28 +21,61 @@ Transformei a automação que atualiza este perfil em uma Action que você pode 
 
 **59 h 19 min** de atividade registrada
 
+<picture><source media="(max-width: 600px)" srcset="./wakatime-mobile.svg"><img src="./wakatime-desktop.svg" alt="Rankings do WakaTime por tempo registrado. Os dados completos estão abaixo."></picture>
+
+<details>
+<summary>Ver todas as métricas</summary>
+
+**Editores e ferramentas**
+
+| Nome | Tempo | Participação |
+|---|---:|---:|
+| Claude Code | 44 h 05 min | 74,33% |
+| Safari | 7 h 38 min | 12,88% |
+| Warp | 3 h 53 min | 6,56% |
+| ChatGPT | 3 h 01 min | 5,11% |
+| Spotify | 35 min | 1% |
+| Notion | 3 min | 0,1% |
+| Discord | 0 min | 0,02% |
+| Zed | 0 min | 0% |
+
 **Linguagens e formatos**
 
-Markdown `40,25%` · PHP `34,22%` · Diff `3,42%` · Outros `22,12%`
+| Nome | Tempo | Participação |
+|---|---:|---:|
+| Markdown | 23 h 52 min | 40,25% |
+| PHP | 20 h 18 min | 34,22% |
+| Outros | 9 h 49 min | 16,56% |
+| Diff | 2 h 01 min | 3,42% |
+| Python | 55 min | 1,57% |
+| Text | 51 min | 1,46% |
+| Bash | 48 min | 1,36% |
+| JSON | 14 min | 0,39% |
+| Git | 12 min | 0,35% |
+| Nginx configuration file 3 mins | 0 min | 0,09% |
+| XML | 2 min | 0,08% |
+| YAML | 2 min | 0,07% |
+| Blade Template | 2 min | 0,07% |
+| HTML | 1 min | 0,05% |
+| JavaScript | 1 min | 0,04% |
+| Docker | 0 min | 0,03% |
+| INI | 0 min | 0% |
+| Makefile | 0 min | 0% |
 
 **Atividades registradas**
 
-Programação com IA `80,62%` · Navegação `10,23%` · Programação `9,02%` · Documentação `0,1%` · Outros `0,02%`
+| Nome | Tempo | Participação |
+|---|---:|---:|
+| Programação com IA | 47 h 50 min | 80,62% |
+| Navegação | 6 h 04 min | 10,23% |
+| Programação | 5 h 21 min | 9,02% |
+| Documentação | 3 min | 0,1% |
+| Revisão de código | 0 min | 0,02% |
 
-<details>
-<summary>Ver editores e sistema operacional</summary>
+**Sistema operacional**
 
-| Editor | Tempo registrado |
-|---|---:|
-| Claude Code | 44 h 05 min |
-| Safari | 7 h 38 min |
-| Warp | 3 h 53 min |
-| ChatGPT | 3 h 01 min |
-| Spotify | 35 min |
-| Notion | 3 min |
-| Discord | 0 min |
-| Zed | 0 min |
-
-**Sistema operacional** · macOS `100%`
+| Nome | Tempo | Participação |
+|---|---:|---:|
+| macOS | 59 h 19 min | 100% |
 
 </details>

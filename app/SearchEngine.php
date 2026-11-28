@@ -48,24 +48,30 @@ class SearchEngine
 
     public function updateFromJson(string $json): void
     {
-        $metrics = $this->formatMetrics($json);
+        $images = [];
+        $metrics = $this->formatMetrics($json, $images);
         $current = is_file('README.md') ? $this->read('README.md') : '';
         $next = $this->composeReadme($current, $metrics);
+        foreach ($images as $file => $image) {
+            if (!is_file($file) || $this->read($file) !== $image) {
+                $this->writeFile($file, $image);
+            }
+        }
         if ($current === $next) {
             echo "Métricas sem alterações.\n";
             return;
         }
-        $this->writeReadme($next);
+        $this->writeFile('README.md', $next);
         echo "README atualizado.\n";
     }
 
-    private function formatMetrics(string $json): string
+    private function formatMetrics(string $json, array &$images): string
     {
         $response = json_decode($json, true, flags: JSON_THROW_ON_ERROR);
         if (!is_array($response['data'] ?? null)) {
             throw new UnexpectedValueException('Resposta inválida do WakaTime.');
         }
-        return EngineeringWeek::render($response['data']);
+        return EngineeringWeek::render($response['data'], $images);
     }
 
     private function composeReadme(string $current, string $metrics): string
@@ -90,7 +96,7 @@ class SearchEngine
         return rtrim($this->read('markdown/TOP.md')) . "\n\n$metrics\n" . $this->read('markdown/BOTTOM.md');
     }
 
-    private function writeReadme(string $next): void
+    private function writeFile(string $file, string $next): void
     {
         // Mesmo diretório para que a troca do arquivo seja atômica.
         $temp = tempnam('.', '.wakatime-');
@@ -99,8 +105,8 @@ class SearchEngine
         }
         try {
             if (file_put_contents($temp, $next) !== strlen($next)
-                || !chmod($temp, is_file('README.md') ? fileperms('README.md') & 0777 : 0644)
-                || !rename($temp, 'README.md')) {
+                || !chmod($temp, is_file($file) ? fileperms($file) & 0777 : 0644)
+                || !rename($temp, $file)) {
                 throw new RuntimeException('Falha ao gravar o README.');
             }
         } finally {

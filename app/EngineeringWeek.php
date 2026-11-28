@@ -19,7 +19,7 @@ final class EngineeringWeek
         'Other' => 'Outros',
     ];
 
-    public static function render(array $data): string
+    public static function render(array $data, array &$images = []): string
     {
         $sections = [];
         $total = $data['total_seconds_including_other_language'] ?? null;
@@ -41,49 +41,74 @@ final class EngineeringWeek
         if ($fronts !== '') {
             $sections[] = $fronts;
         }
-        foreach (['languages' => ['Linguagens e formatos', 3], 'categories' => ['Atividades registradas', 4]] as $key => [$title, $limit]) {
+        $groups = [];
+        $details = [];
+        foreach (['editors' => 'Editores e ferramentas', 'languages' => 'Linguagens e formatos',
+                  'categories' => 'Atividades registradas', 'operating_systems' => 'Sistema operacional'] as $key => $title) {
             if (!isset($data[$key])) {
                 continue;
             }
             $rows = self::rows($data[$key]);
-            $labels = [];
-            $tail = 0;
+            $groups[$title] = [];
+            $lines = ["**$title**", '', '| Nome | Tempo | Participação |', '|---|---:|---:|'];
             foreach ($rows as $row) {
-                if (count($labels) >= $limit || $row['name'] === 'Other') {
-                    $tail += $row['percent'];
-                } else {
-                    $labels[] = self::label($row['name']) . ' `' . self::percent($row['percent']) . '`';
+                $time = isset($row['total_seconds']) ? self::duration((float) $row['total_seconds']) : $row['text'];
+                $percentage = self::percent($row['percent']);
+                $lines[] = '| ' . self::label($row['name']) . ' | ' . self::label($time) . " | $percentage |";
+                if (count($groups[$title]) < 4) {
+                    $groups[$title][] = [self::LABELS[$row['name']] ?? $row['name'], $time, $row['percent']];
                 }
             }
-            if ($tail > 0) {
-                $labels[] = 'Outros `' . self::percent($tail) . '`';
-            }
-            $sections[] = "**$title**\n\n" . ($labels ? implode(' · ', $labels) : 'Sem atividade no período.');
+            $details[] = $rows ? implode("\n", $lines) : "**$title** · Sem atividade no período.";
         }
-        $details = [];
-        if (isset($data['editors'])) {
-            $rows = self::rows($data['editors']);
-            $lines = ['| Editor | Tempo registrado |', '|---|---:|'];
-            foreach ($rows as $row) {
-                $time = isset($row['total_seconds']) ? self::duration((float) $row['total_seconds']) : self::label($row['text']);
-                $lines[] = '| ' . self::label($row['name']) . ' | ' . $time . ' |';
+        if ($groups) {
+            foreach ([2 => 'desktop', 1 => 'mobile'] as $columns => $layout) {
+                $images["wakatime-$layout.svg"] = self::terminal($groups, $columns);
             }
-            $details[] = $rows ? implode("\n", $lines) : '**Editores** · Sem atividade no período.';
-        }
-        if (isset($data['operating_systems'])) {
-            $items = [];
-            foreach (self::rows($data['operating_systems']) as $row) {
-                $items[] = self::label($row['name']) . ' `' . self::percent($row['percent']) . '`';
-            }
-            $details[] = '**Sistema operacional** · ' . ($items ? implode(' · ', $items) : 'Sem atividade no período.');
-        }
-        if ($details) {
-            $sections[] = "<details>\n<summary>Ver editores e sistema operacional</summary>\n\n" . implode("\n\n", $details) . "\n\n</details>";
+            $sections[] = '<picture><source media="(max-width: 600px)" srcset="./wakatime-mobile.svg">'
+                . '<img src="./wakatime-desktop.svg" alt="Rankings do WakaTime por tempo registrado. Os dados completos estão abaixo."></picture>';
+            $sections[] = "<details>\n<summary>Ver todas as métricas</summary>\n\n" . implode("\n\n", $details) . "\n\n</details>";
         }
         if (!$sections) {
             throw new UnexpectedValueException('O WakaTime não retornou métricas disponíveis.');
         }
         return implode("\n\n", $sections);
+    }
+
+    private static function terminal(array $groups, int $columns): string
+    {
+        $width = 440 * $columns;
+        $height = 66 + (int) ceil(count($groups) / $columns) * 170;
+        $svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="' . $width . '" height="' . $height
+            . '" viewBox="0 0 ' . $width . ' ' . $height . '" font-family="ui-monospace,monospace">',
+            '<rect width="100%" height="100%" rx="14" fill="#101820"/>',
+            '<text x="20" y="37" fill="#7de1bb" font-size="22" font-weight="bold">semana.log</text>'];
+        $text = static function (int $x, int $y, string $value, string $color, string $anchor = 'start'): string {
+            return sprintf('<text x="%d" y="%d" fill="%s" font-size="14" text-anchor="%s">%s</text>',
+                $x, $y, $color, $anchor, htmlspecialchars($value, ENT_XML1 | ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'));
+        };
+        $index = 0;
+        foreach ($groups as $title => $rows) {
+            $x = 20 + ($index % $columns) * 440;
+            $y = 70 + intdiv($index, $columns) * 170;
+            $color = $index++ % 2 ? '#7bc9ff' : '#7de1bb';
+            $svg[] = $text($x, $y, $title, $color);
+            if (!$rows) {
+                $svg[] = $text($x, $y + 32, 'Sem atividade no período.', '#b9c8d4');
+            }
+            foreach ($rows as [$name, $time, $percent]) {
+                $y += 29;
+                $short = preg_replace('/^(.{15}).{2,}$/us', '$1…', $name);
+                $svg[] = $text($x, $y, $short, '#ecf3f7');
+                $svg[] = sprintf('<rect x="%d" y="%d" width="84" height="8" rx="3" fill="#31414d"/>', $x + 145, $y - 9);
+                $svg[] = sprintf('<rect x="%d" y="%d" width="%d" height="8" rx="3" fill="%s"/>',
+                    $x + 145, $y - 9, round(0.84 * $percent), $color);
+                $svg[] = $text($x + 332, $y, $time, '#d1dde5', 'end');
+                $svg[] = $text($x + 407, $y, self::percent($percent), '#d1dde5', 'end');
+            }
+        }
+        $svg[] = '</svg>';
+        return implode("\n", $svg) . "\n";
     }
 
     private static function rows(mixed $rows): array
