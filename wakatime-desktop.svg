@@ -4,70 +4,70 @@
 <text x="20" y="70" fill="#7de1bb" font-size="14" text-anchor="start">Editores e ferramentas</text>
 <text x="20" y="99" fill="#ecf3f7" font-size="14" text-anchor="start">Claude Code</text>
 <rect x="165" y="90" width="84" height="8" rx="3" fill="#31414d"/>
-<rect x="165" y="90" width="67" height="8" rx="3" fill="#7de1bb"/>
-<text x="352" y="99" fill="#d1dde5" font-size="14" text-anchor="end">61 h 35 min</text>
-<text x="427" y="99" fill="#d1dde5" font-size="14" text-anchor="end">79,43%</text>
+<rect x="165" y="90" width="66" height="8" rx="3" fill="#7de1bb"/>
+<text x="352" y="99" fill="#d1dde5" font-size="14" text-anchor="end">59 h 14 min</text>
+<text x="427" y="99" fill="#d1dde5" font-size="14" text-anchor="end">78,57%</text>
 <text x="20" y="128" fill="#ecf3f7" font-size="14" text-anchor="start">Safari</text>
 <rect x="165" y="119" width="84" height="8" rx="3" fill="#31414d"/>
-<rect x="165" y="119" width="8" height="8" rx="3" fill="#7de1bb"/>
-<text x="352" y="128" fill="#d1dde5" font-size="14" text-anchor="end">7 h 46 min</text>
-<text x="427" y="128" fill="#d1dde5" font-size="14" text-anchor="end">10,03%</text>
+<rect x="165" y="119" width="9" height="8" rx="3" fill="#7de1bb"/>
+<text x="352" y="128" fill="#d1dde5" font-size="14" text-anchor="end">8 h 21 min</text>
+<text x="427" y="128" fill="#d1dde5" font-size="14" text-anchor="end">11,09%</text>
 <text x="20" y="157" fill="#ecf3f7" font-size="14" text-anchor="start">Warp</text>
 <rect x="165" y="148" width="84" height="8" rx="3" fill="#31414d"/>
-<rect x="165" y="148" width="5" height="8" rx="3" fill="#7de1bb"/>
-<text x="352" y="157" fill="#d1dde5" font-size="14" text-anchor="end">4 h 18 min</text>
-<text x="427" y="157" fill="#d1dde5" font-size="14" text-anchor="end">5,55%</text>
+<rect x="165" y="148" width="4" height="8" rx="3" fill="#7de1bb"/>
+<text x="352" y="157" fill="#d1dde5" font-size="14" text-anchor="end">3 h 57 min</text>
+<text x="427" y="157" fill="#d1dde5" font-size="14" text-anchor="end">5,25%</text>
 <text x="20" y="186" fill="#ecf3f7" font-size="14" text-anchor="start">ChatGPT</text>
 <rect x="165" y="177" width="84" height="8" rx="3" fill="#31414d"/>
 <rect x="165" y="177" width="4" height="8" rx="3" fill="#7de1bb"/>
-<text x="352" y="186" fill="#d1dde5" font-size="14" text-anchor="end">3 h 16 min</text>
-<text x="427" y="186" fill="#d1dde5" font-size="14" text-anchor="end">4,22%</text>
+<text x="352" y="186" fill="#d1dde5" font-size="14" text-anchor="end">3 h 11 min</text>
+<text x="427" y="186" fill="#d1dde5" font-size="14" text-anchor="end">4,23%</text>
 <text x="460" y="70" fill="#7bc9ff" font-size="14" text-anchor="start">Linguagens e formatos</text>
 <text x="460" y="99" fill="#ecf3f7" font-size="14" text-anchor="start">PHP</text>
 <rect x="605" y="90" width="84" height="8" rx="3" fill="#31414d"/>
-<rect x="605" y="90" width="27" height="8" rx="3" fill="#7bc9ff"/>
-<text x="792" y="99" fill="#d1dde5" font-size="14" text-anchor="end">25 h 20 min</text>
-<text x="867" y="99" fill="#d1dde5" font-size="14" text-anchor="end">32,68%</text>
+<rect x="605" y="90" width="26" height="8" rx="3" fill="#7bc9ff"/>
+<text x="792" y="99" fill="#d1dde5" font-size="14" text-anchor="end">23 h 24 min</text>
+<text x="867" y="99" fill="#d1dde5" font-size="14" text-anchor="end">31,05%</text>
 <text x="460" y="128" fill="#ecf3f7" font-size="14" text-anchor="start">Markdown</text>
 <rect x="605" y="119" width="84" height="8" rx="3" fill="#31414d"/>
-<rect x="605" y="119" width="21" height="8" rx="3" fill="#7bc9ff"/>
-<text x="792" y="128" fill="#d1dde5" font-size="14" text-anchor="end">19 h 09 min</text>
-<text x="867" y="128" fill="#d1dde5" font-size="14" text-anchor="end">24,7%</text>
+<rect x="605" y="119" width="20" height="8" rx="3" fill="#7bc9ff"/>
+<text x="792" y="128" fill="#d1dde5" font-size="14" text-anchor="end">17 h 42 min</text>
+<text x="867" y="128" fill="#d1dde5" font-size="14" text-anchor="end">23,47%</text>
 <text x="460" y="157" fill="#ecf3f7" font-size="14" text-anchor="start">Outros</text>
 <rect x="605" y="148" width="84" height="8" rx="3" fill="#31414d"/>
 <rect x="605" y="148" width="10" height="8" rx="3" fill="#7bc9ff"/>
-<text x="792" y="157" fill="#d1dde5" font-size="14" text-anchor="end">9 h 04 min</text>
-<text x="867" y="157" fill="#d1dde5" font-size="14" text-anchor="end">11,7%</text>
+<text x="792" y="157" fill="#d1dde5" font-size="14" text-anchor="end">9 h 14 min</text>
+<text x="867" y="157" fill="#d1dde5" font-size="14" text-anchor="end">12,26%</text>
 <text x="460" y="186" fill="#ecf3f7" font-size="14" text-anchor="start">Python</text>
 <rect x="605" y="177" width="84" height="8" rx="3" fill="#31414d"/>
-<rect x="605" y="177" width="7" height="8" rx="3" fill="#7bc9ff"/>
-<text x="792" y="186" fill="#d1dde5" font-size="14" text-anchor="end">6 h 44 min</text>
-<text x="867" y="186" fill="#d1dde5" font-size="14" text-anchor="end">8,69%</text>
+<rect x="605" y="177" width="8" height="8" rx="3" fill="#7bc9ff"/>
+<text x="792" y="186" fill="#d1dde5" font-size="14" text-anchor="end">6 h 45 min</text>
+<text x="867" y="186" fill="#d1dde5" font-size="14" text-anchor="end">8,97%</text>
 <text x="20" y="240" fill="#7de1bb" font-size="14" text-anchor="start">Atividades registradas</text>
 <text x="20" y="269" fill="#ecf3f7" font-size="14" text-anchor="start">Programação com…</text>
 <rect x="165" y="260" width="84" height="8" rx="3" fill="#31414d"/>
-<rect x="165" y="260" width="73" height="8" rx="3" fill="#7de1bb"/>
-<text x="352" y="269" fill="#d1dde5" font-size="14" text-anchor="end">67 h 02 min</text>
-<text x="427" y="269" fill="#d1dde5" font-size="14" text-anchor="end">86,45%</text>
+<rect x="165" y="260" width="71" height="8" rx="3" fill="#7de1bb"/>
+<text x="352" y="269" fill="#d1dde5" font-size="14" text-anchor="end">64 h 09 min</text>
+<text x="427" y="269" fill="#d1dde5" font-size="14" text-anchor="end">85,09%</text>
 <text x="20" y="298" fill="#ecf3f7" font-size="14" text-anchor="start">Programação</text>
 <rect x="165" y="289" width="84" height="8" rx="3" fill="#31414d"/>
 <rect x="165" y="289" width="6" height="8" rx="3" fill="#7de1bb"/>
-<text x="352" y="298" fill="#d1dde5" font-size="14" text-anchor="end">5 h 11 min</text>
-<text x="427" y="298" fill="#d1dde5" font-size="14" text-anchor="end">6,7%</text>
-<text x="20" y="327" fill="#ecf3f7" font-size="14" text-anchor="start">Revisão de códi…</text>
+<text x="352" y="298" fill="#d1dde5" font-size="14" text-anchor="end">5 h 08 min</text>
+<text x="427" y="298" fill="#d1dde5" font-size="14" text-anchor="end">6,81%</text>
+<text x="20" y="327" fill="#ecf3f7" font-size="14" text-anchor="start">Navegação</text>
 <rect x="165" y="318" width="84" height="8" rx="3" fill="#31414d"/>
-<rect x="165" y="318" width="3" height="8" rx="3" fill="#7de1bb"/>
-<text x="352" y="327" fill="#d1dde5" font-size="14" text-anchor="end">2 h 49 min</text>
-<text x="427" y="327" fill="#d1dde5" font-size="14" text-anchor="end">3,65%</text>
-<text x="20" y="356" fill="#ecf3f7" font-size="14" text-anchor="start">Navegação</text>
+<rect x="165" y="318" width="4" height="8" rx="3" fill="#7de1bb"/>
+<text x="352" y="327" fill="#d1dde5" font-size="14" text-anchor="end">3 h 20 min</text>
+<text x="427" y="327" fill="#d1dde5" font-size="14" text-anchor="end">4,43%</text>
+<text x="20" y="356" fill="#ecf3f7" font-size="14" text-anchor="start">Revisão de códi…</text>
 <rect x="165" y="347" width="84" height="8" rx="3" fill="#31414d"/>
 <rect x="165" y="347" width="3" height="8" rx="3" fill="#7de1bb"/>
-<text x="352" y="356" fill="#d1dde5" font-size="14" text-anchor="end">2 h 26 min</text>
-<text x="427" y="356" fill="#d1dde5" font-size="14" text-anchor="end">3,16%</text>
+<text x="352" y="356" fill="#d1dde5" font-size="14" text-anchor="end">2 h 44 min</text>
+<text x="427" y="356" fill="#d1dde5" font-size="14" text-anchor="end">3,63%</text>
 <text x="460" y="240" fill="#7bc9ff" font-size="14" text-anchor="start">Sistema operacional</text>
 <text x="460" y="269" fill="#ecf3f7" font-size="14" text-anchor="start">macOS</text>
 <rect x="605" y="260" width="84" height="8" rx="3" fill="#31414d"/>
 <rect x="605" y="260" width="84" height="8" rx="3" fill="#7bc9ff"/>
-<text x="792" y="269" fill="#d1dde5" font-size="14" text-anchor="end">77 h 33 min</text>
+<text x="792" y="269" fill="#d1dde5" font-size="14" text-anchor="end">75 h 24 min</text>
 <text x="867" y="269" fill="#d1dde5" font-size="14" text-anchor="end">100%</text>
 </svg>
