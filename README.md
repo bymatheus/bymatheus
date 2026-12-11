@@ -17,7 +17,7 @@ Transformei a automação que atualiza este perfil em uma Action que você pode 
 
 ## Minha semana em engenharia
 
-**39 h 12 min** de atividade registrada · 5 dias ativos · 7 h 50 min por dia ativo
+**30 h 16 min** de atividade registrada · 5 dias ativos · 6 h 03 min por dia ativo
 
 <picture><source media="(max-width: 600px)" srcset="./wakatime-mobile.svg"><img src="./wakatime-desktop.svg" alt="Rankings do WakaTime por tempo registrado. Os dados completos estão abaixo."></picture>
 
@@ -28,52 +28,50 @@ Transformei a automação que atualiza este perfil em uma Action que você pode 
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| Claude Code | 26 h 21 min | 67,23% |
-| Safari | 9 h 33 min | 24,38% |
-| Warp | 1 h 38 min | 4,17% |
-| Spotify | 1 h 13 min | 3,13% |
-| ChatGPT | 24 min | 1,03% |
-| Notion | 1 min | 0,06% |
+| Claude Code | 19 h 34 min | 64,65% |
+| Safari | 8 h 21 min | 27,6% |
+| Warp | 1 h 24 min | 4,66% |
+| Spotify | 38 min | 2,1% |
+| ChatGPT | 16 min | 0,93% |
+| Notion | &#60;1 min | 0,05% |
 
 **Linguagens e formatos**
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| PHP | 14 h 42 min | 37,5% |
-| JSON | 6 h 30 min | 16,61% |
-| Markdown | 5 h 44 min | 14,65% |
-| Outros | 5 h 21 min | 13,68% |
-| TypeScript | 2 h 13 min | 5,68% |
-| Python | 1 h 23 min | 3,54% |
-| Diff | 1 h 01 min | 2,6% |
-| Text | 52 min | 2,22% |
-| Bash | 28 min | 1,19% |
-| YAML | 18 min | 0,81% |
-| JavaScript | 15 min | 0,67% |
-| HTML | 9 min | 0,4% |
-| Swift | 5 min | 0,23% |
-| NEON | 2 min | 0,1% |
-| Makefile | 1 min | 0,08% |
-| CSS | &#60;1 min | 0,01% |
+| PHP | 9 h 52 min | 32,59% |
+| JSON | 5 h 14 min | 17,33% |
+| Markdown | 4 h 32 min | 15,01% |
+| Outros | 4 h 30 min | 14,91% |
+| TypeScript | 2 h 12 min | 7,3% |
+| Python | 1 h 01 min | 3,38% |
+| Diff | 54 min | 2,99% |
+| Text | 43 min | 2,39% |
+| Bash | 22 min | 1,23% |
+| YAML | 18 min | 0,99% |
+| JavaScript | 15 min | 0,87% |
+| HTML | 9 min | 0,52% |
+| Swift | 5 min | 0,3% |
+| Makefile | 1 min | 0,11% |
+| Docker | &#60;1 min | 0,03% |
+| CSS | &#60;1 min | 0,02% |
 | Image &#40;svg&#41; | &#60;1 min | 0,01% |
 | Git Config | &#60;1 min | 0,01% |
-| INI | &#60;1 min | 0% |
-| Docker | &#60;1 min | 0% |
 
 **Atividades registradas**
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| Programação com IA | 29 h 53 min | 76,26% |
-| Navegação | 5 h 25 min | 13,85% |
-| Programação | 2 h 18 min | 5,9% |
-| Revisão de código | 1 h 32 min | 3,94% |
-| Documentação | 1 min | 0,06% |
+| Programação com IA | 22 h 02 min | 72,78% |
+| Navegação | 5 h 24 min | 17,88% |
+| Programação | 1 h 41 min | 5,58% |
+| Revisão de código | 1 h 07 min | 3,71% |
+| Documentação | &#60;1 min | 0,05% |
 
 **Sistema operacional**
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| macOS | 39 h 12 min | 100% |
+| macOS | 30 h 16 min | 100% |
 
 </details>
