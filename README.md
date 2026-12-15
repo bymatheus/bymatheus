@@ -17,7 +17,7 @@ Transformei a automação que atualiza este perfil em uma Action que você pode 
 
 ## Minha semana em engenharia
 
-**22 h 26 min** de atividade registrada · 4 dias ativos · 5 h 36 min por dia ativo
+**14 h 42 min** de atividade registrada · 3 dias ativos · 4 h 54 min por dia ativo
 
 <picture><source media="(max-width: 600px)" srcset="./wakatime-mobile.svg"><img src="./wakatime-desktop.svg" alt="Rankings do WakaTime por tempo registrado. Os dados completos estão abaixo."></picture>
 
@@ -28,46 +28,43 @@ Transformei a automação que atualiza este perfil em uma Action que você pode 
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| Claude Code | 13 h 58 min | 62,24% |
-| Safari | 6 h 32 min | 29,15% |
-| Warp | 1 h 09 min | 5,2% |
-| Spotify | 34 min | 2,58% |
-| ChatGPT | 10 min | 0,8% |
-| Notion | &#60;1 min | 0,02% |
+| Claude Code | 10 h 20 min | 70,3% |
+| Safari | 3 h 07 min | 21,25% |
+| Warp | 33 min | 3,77% |
+| Spotify | 32 min | 3,72% |
+| ChatGPT | 8 min | 0,96% |
 
 **Linguagens e formatos**
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| PHP | 5 h 24 min | 24,11% |
-| JSON | 4 h 57 min | 22,11% |
-| Outros | 3 h 54 min | 17,37% |
-| Markdown | 3 h 52 min | 17,27% |
-| TypeScript | 1 h 49 min | 8,1% |
-| Diff | 53 min | 3,97% |
-| Python | 37 min | 2,79% |
-| Text | 26 min | 1,97% |
-| YAML | 15 min | 1,14% |
-| Bash | 12 min | 0,89% |
-| HTML | 2 min | 0,16% |
-| Swift | &#60;1 min | 0,04% |
-| Docker | &#60;1 min | 0,04% |
-| CSS | &#60;1 min | 0,02% |
+| PHP | 4 h 03 min | 27,62% |
+| Outros | 3 h 02 min | 20,74% |
+| Markdown | 2 h 32 min | 17,28% |
+| JSON | 2 h 30 min | 17,04% |
+| TypeScript | 1 h 41 min | 11,54% |
+| Text | 22 min | 2,56% |
+| Python | 12 min | 1,44% |
+| Diff | 7 min | 0,86% |
+| Bash | 4 min | 0,56% |
+| HTML | 2 min | 0,25% |
+| Docker | &#60;1 min | 0,06% |
+| CSS | &#60;1 min | 0,03% |
+| YAML | &#60;1 min | 0,01% |
 | JavaScript | &#60;1 min | 0% |
 
 **Atividades registradas**
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| Programação com IA | 15 h 46 min | 70,25% |
-| Navegação | 5 h 17 min | 23,57% |
-| Programação | 1 h 22 min | 6,16% |
-| Documentação | &#60;1 min | 0,02% |
+| Programação com IA | 11 h 28 min | 78,06% |
+| Navegação | 2 h 17 min | 15,6% |
+| Programação | 55 min | 6,35% |
 
 **Sistema operacional**
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| macOS | 22 h 26 min | 100% |
+| macOS | 14 h 42 min | 100% |
 
 </details>
