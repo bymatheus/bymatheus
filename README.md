@@ -17,7 +17,7 @@ Transformei a automação que atualiza este perfil em uma Action que você pode 
 
 ## Minha semana em engenharia
 
-**9 h 48 min** de atividade registrada · 2 dias ativos · 4 h 54 min por dia ativo
+**29 min** de atividade registrada · 1 dia ativo · 29 min por dia ativo
 
 <picture><source media="(max-width: 600px)" srcset="./wakatime-mobile.svg"><img src="./wakatime-desktop.svg" alt="Rankings do WakaTime por tempo registrado. Os dados completos estão abaixo."></picture>
 
@@ -28,43 +28,36 @@ Transformei a automação que atualiza este perfil em uma Action que você pode 
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| Claude Code | 8 h 00 min | 81,71% |
-| Safari | 1 h 09 min | 11,86% |
-| Spotify | 17 min | 2,95% |
-| Warp | 15 min | 2,65% |
-| ChatGPT | 4 min | 0,83% |
+| Safari | 27 min | 93,49% |
+| Claude Code | 1 min | 5,73% |
+| Warp | &#60;1 min | 0,54% |
+| Spotify | &#60;1 min | 0,24% |
 
 **Linguagens e formatos**
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| PHP | 3 h 26 min | 35,09% |
-| Outros | 2 h 08 min | 21,8% |
-| Markdown | 1 h 57 min | 19,94% |
-| TypeScript | 1 h 02 min | 10,64% |
-| JSON | 43 min | 7,39% |
-| Text | 17 min | 2,9% |
-| Bash | 4 min | 0,84% |
-| Diff | 4 min | 0,74% |
-| Python | 2 min | 0,45% |
-| Docker | &#60;1 min | 0,1% |
-| CSS | &#60;1 min | 0,05% |
-| HTML | &#60;1 min | 0,04% |
-| YAML | &#60;1 min | 0,02% |
-| JavaScript | &#60;1 min | 0% |
+| Outros | 28 min | 95,17% |
+| Python | &#60;1 min | 2,43% |
+| Docker | &#60;1 min | 1,55% |
+| JSON | &#60;1 min | 0,68% |
+| PHP | &#60;1 min | 0,09% |
+| TypeScript | &#60;1 min | 0,05% |
+| Markdown | &#60;1 min | 0,04% |
+| Text | &#60;1 min | 0,01% |
 
 **Atividades registradas**
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| Programação com IA | 8 h 55 min | 91,1% |
-| Navegação | 26 min | 4,54% |
-| Programação | 25 min | 4,36% |
+| Navegação | 24 min | 82,12% |
+| Programação com IA | 5 min | 17,32% |
+| Programação | &#60;1 min | 0,56% |
 
 **Sistema operacional**
 
 | Nome | Tempo | Participação |
 |---|---:|---:|
-| macOS | 9 h 48 min | 100% |
+| macOS | 29 min | 100% |
 
 </details>
