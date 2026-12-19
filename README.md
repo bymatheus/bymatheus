@@ -17,47 +17,19 @@ Transformei a automação que atualiza este perfil em uma Action que você pode 
 
 ## Minha semana em engenharia
 
-**29 min** de atividade registrada · 1 dia ativo · 29 min por dia ativo
+**0 min** de atividade registrada · 0 dias ativos
 
 <picture><source media="(max-width: 600px)" srcset="./wakatime-mobile.svg"><img src="./wakatime-desktop.svg" alt="Rankings do WakaTime por tempo registrado. Os dados completos estão abaixo."></picture>
 
 <details>
 <summary>Ver todas as métricas</summary>
 
-**Editores e ferramentas**
+**Editores e ferramentas** · Sem atividade no período.
 
-| Nome | Tempo | Participação |
-|---|---:|---:|
-| Safari | 27 min | 93,49% |
-| Claude Code | 1 min | 5,73% |
-| Warp | &#60;1 min | 0,54% |
-| Spotify | &#60;1 min | 0,24% |
+**Linguagens e formatos** · Sem atividade no período.
 
-**Linguagens e formatos**
+**Atividades registradas** · Sem atividade no período.
 
-| Nome | Tempo | Participação |
-|---|---:|---:|
-| Outros | 28 min | 95,17% |
-| Python | &#60;1 min | 2,43% |
-| Docker | &#60;1 min | 1,55% |
-| JSON | &#60;1 min | 0,68% |
-| PHP | &#60;1 min | 0,09% |
-| TypeScript | &#60;1 min | 0,05% |
-| Markdown | &#60;1 min | 0,04% |
-| Text | &#60;1 min | 0,01% |
-
-**Atividades registradas**
-
-| Nome | Tempo | Participação |
-|---|---:|---:|
-| Navegação | 24 min | 82,12% |
-| Programação com IA | 5 min | 17,32% |
-| Programação | &#60;1 min | 0,56% |
-
-**Sistema operacional**
-
-| Nome | Tempo | Participação |
-|---|---:|---:|
-| macOS | 29 min | 100% |
+**Sistema operacional** · Sem atividade no período.
 
 </details>
